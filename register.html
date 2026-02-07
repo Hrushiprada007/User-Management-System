@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>User Registration</title>
+<style>
+    body {
+        font-family: Arial;
+        background: linear-gradient(to right, #6a11cb, #2575fc);
+    }
+    .container {
+        width: 350px;
+        margin: 100px auto;
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+    h2 {
+        text-align: center;
+        color: #2575fc;
+    }
+    label {
+        font-weight: bold;
+    }
+    input {
+        width: 100%;
+        padding: 8px;
+        margin: 6px 0 12px 0;
+    }
+    .gender {
+        margin-bottom: 12px;
+    }
+    button {
+        width: 100%;
+        padding: 10px;
+        background: #2575fc;
+        color: white;
+        border: none;
+        font-size: 16px;
+        cursor: pointer;
+    }
+    button:hover {
+        background: #1a5ed8;
+    }
+    a {
+        text-decoration: none;
+        color: #2575fc;
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Registration</h2>
+    <form action="register" method="post">
+
+        <label>First Name</label>
+        <input type="text" name="fname" placeholder="Your first name" required>
+
+        <label>Last Name</label>
+        <input type="text" name="lname" placeholder="Your last name" required>
+
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Email" required>
+
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Password" required>
+
+        <label>Gender</label>
+        <div class="gender">
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="other">Other
+        </div>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <p align="center">
+        Already registered? <a href="login.html">Login</a>
+    </p>
+</div>
+
+</body>
+</html>
